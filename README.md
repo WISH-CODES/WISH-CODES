@@ -11,8 +11,6 @@ Python · FastAPI · PostgreSQL · Redis · Docker
 
 I spent about 1.4 years at TCS working on backend APIs and healthcare-related digital design (dental CAD/CAM). I am now transitioning into AI engineering, building projects step by step and documenting what I learn.
 
-**Research interest:** applied AI, especially energy-aware resource scheduling for edge AI workloads — balancing latency, cost, and energy use.
-
 ## Currently learning and building
 
 Dec 2026 – Feb 2027. Projects are added here only when finished.
