@@ -14,7 +14,7 @@
 ## 🧭 About me
 I spent about **1.4 years at TCS** working on backend APIs and healthcare-related digital design (dental CAD/CAM). Now I'm transitioning into **AI engineering** — building in public, step by step, honestly.
 
-🔬 **Research interest:** applied AI. I prepared a MEXT research proposal on **energy-aware resource scheduling for edge AI workloads** — balancing latency, cost, and energy use.
+🔬 **Research interest:** applied AI — **energy-aware resource scheduling for edge AI workloads**, balancing latency, cost, and energy use.
 
 ---
 
